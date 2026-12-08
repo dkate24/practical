@@ -5,7 +5,7 @@ pipeline {
         stage('Cloning') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/username/repo.git'
+                    url: 'https://github.com/dkate24/practical.git'
             }
         }
 
