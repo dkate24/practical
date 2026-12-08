@@ -11,13 +11,7 @@ pipeline {
 
         stage('Deploy') {
             steps {
-                sh 'sudo cp index.html /var/www/html/'
-            }
-        }
-
-        stage('Restart') {
-            steps {
-                sh 'sudo systemctl restart apache2'
+                sh 'cp index.html /var/www/html/'
             }
         }
     }
